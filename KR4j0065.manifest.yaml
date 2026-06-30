@@ -1,0 +1,102 @@
+canonical_identifier: bkk:krp/KR4j0065/v1
+canonical_location: https://kanripo.org/bkk/KR4j0065/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 樂府雅詩
+  date: '2015-09-11 23:36:43.225600'
+  source:
+    repository: kanripo
+    path: KR4j0065
+  base_edition: SBCK
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: SBCK
+  label: 【四部叢刊】
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4j0065_000.yaml, hash: 'sha256:503a6febbaccaade465a0dfce20a07a564a0b56c4e935fee8577a5e05946f4c3'}
+  - {seq: 1, filename: KR4j0065_001.yaml, hash: 'sha256:ed7b60c447fb0099340771493d13e6ffe19f662e28fc0775c15bbe9b91c9e022'}
+  - {seq: 2, filename: KR4j0065_002.yaml, hash: 'sha256:aa7eed64f1754b2e8a2d9dc68bf9dddfb5e7c1fd030dcf008b847b763e23848f'}
+  - {seq: 3, filename: KR4j0065_003.yaml, hash: 'sha256:f8a1fa65518c04e5dda3734f20bb696577a88d825a456d7b1d2fe8457d9a35ad'}
+  - {seq: 4, filename: KR4j0065_004.yaml, hash: 'sha256:59baba825163f5e49edbb3767929cb979ee1a1643a32c2b80d666d0713fce11f'}
+  - {seq: 5, filename: KR4j0065_005.yaml, hash: 'sha256:bedbeacad3198e32f4de2efa1cb7ec958b74db5421330062ba3da6e1da6aaa13'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4j0065_000.markers.yaml, hash: 'sha256:b2aed2659f6131d4061f205b25fd33f93abc430c7e72a136b7921ae0f5b01ff3'}
+  - {seq: 1, role: markers, filename: assets/KR4j0065_001.markers.yaml, hash: 'sha256:ad2433d8c530e12828a5b26180b620ec1547d8a27804f7e84eded0f8a097adf4'}
+  - {seq: 2, role: markers, filename: assets/KR4j0065_002.markers.yaml, hash: 'sha256:bf399abe61442af99addbcfde1f220a8f263cd49461f1ca7d3f6f776eca107d5'}
+  - {seq: 3, role: markers, filename: assets/KR4j0065_003.markers.yaml, hash: 'sha256:56d34c19fae03c1c570e22007a973296c16ea3115e960463217d00ffa529d647'}
+  - {seq: 4, role: markers, filename: assets/KR4j0065_004.markers.yaml, hash: 'sha256:aade9d8a03161c54ee399b62804957311425cd54365d462c84a65d82a00698a7'}
+  - {seq: 5, role: markers, filename: assets/KR4j0065_005.markers.yaml, hash: 'sha256:6d5bd254a552112289966a72b96f7939080517068189edf126479d9814ffd8a3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4j0065_SBCK_000-1a
+    span:
+    - body
+    - 0
+    - 66
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4j0065_SBCK_001-1a
+    span:
+    - body
+    - 0
+    - 13231
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4j0065_SBCK_002-1a
+    span:
+    - body
+    - 0
+    - 19752
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4j0065_SBCK_003-1a
+    span:
+    - body
+    - 0
+    - 17006
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4j0065_SBCK_004-1a
+    span:
+    - body
+    - 0
+    - 7658
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4j0065_SBCK_005-1a
+    span:
+    - body
+    - 0
+    - 4612
+  label: juan 005
+  type: section
+  level: 1
+hash: sha256:e8b58334837ee929b2e5957bd8689ede5dd5c1a01ea4cf9e74dbcebd37702db0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

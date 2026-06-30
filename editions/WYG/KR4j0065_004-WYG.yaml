@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4j0065/WYG/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 樂府雅詩
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 23:36:43.225600'
+  source:
+    repository: kanripo
+    path: KR4j0065/KR4j0065_004.txt
+hash: sha256:bbaeca456fd3196926902284b050096a51788ff70e3bd911d47531f2377c7dfb
