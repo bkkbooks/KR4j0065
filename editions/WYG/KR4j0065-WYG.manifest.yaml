@@ -24,11 +24,11 @@ assets:
   - {seq: 4, filename: KR4j0065_004-WYG.yaml, hash: 'sha256:bbaeca456fd3196926902284b050096a51788ff70e3bd911d47531f2377c7dfb'}
   - {seq: 5, filename: KR4j0065_005-WYG.yaml, hash: 'sha256:73d845ce9072a4c6c58f6e3ca0c7379efef4b801486e8308f7d1e2cd3084cb5f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4j0065_000-WYG.markers.yaml, hash: 'sha256:c119521235cea4b27061b2e91864955aa74e6c7de4189a45e7445de2dd54d194'}
-  - {seq: 1, role: markers, filename: assets/KR4j0065_001-WYG.markers.yaml, hash: 'sha256:31c45d63fee8afbbb74ab96132ede2f3895876621c35ec5253eab4f347a967a7'}
-  - {seq: 2, role: markers, filename: assets/KR4j0065_002-WYG.markers.yaml, hash: 'sha256:f6e4d30a45a427a3e980f7261ac1dcf296e7e10fd14764c0f0d2f7fbd224151b'}
-  - {seq: 3, role: markers, filename: assets/KR4j0065_003-WYG.markers.yaml, hash: 'sha256:c1f833bed4a81bf3d2274a5a7b7d8f4560df3c94dacef1e569a3df1f31c49adf'}
-  - {seq: 5, role: markers, filename: assets/KR4j0065_005-WYG.markers.yaml, hash: 'sha256:ba7b9d5b8a17c46bffaae657b3b2ffc72eba5a8f1a43efd120d3b3f92dc89f22'}
+  - {seq: 0, role: markers, filename: assets/KR4j0065_000-WYG.markers.yaml, hash: 'sha256:d2ccaa370ce641cc85e3e4fa14c3ea9e48919fc0a4372bfeb7e95c80a08e4453'}
+  - {seq: 1, role: markers, filename: assets/KR4j0065_001-WYG.markers.yaml, hash: 'sha256:f888d62969f4a044e8fa436fbec65deb9625a61d313ab98f03260314b4b528fd'}
+  - {seq: 2, role: markers, filename: assets/KR4j0065_002-WYG.markers.yaml, hash: 'sha256:ff4a69343ebf3d44a8f73ffa15e048ae197e95c425b61f64dcff0e4e8a79d479'}
+  - {seq: 3, role: markers, filename: assets/KR4j0065_003-WYG.markers.yaml, hash: 'sha256:73794552dbdb71ff2d16077fc24bcf0a56fb53ca6c08d8206de1809f626403fd'}
+  - {seq: 5, role: markers, filename: assets/KR4j0065_005-WYG.markers.yaml, hash: 'sha256:11ebbeda65eb4ec771f3068b5d8617d5eebf55782c8995aba218acaab26cb301'}
 table_of_contents:
 - ref:
     seq: 0
@@ -80,4 +80,4 @@ table_of_contents:
   label: juan 005
   type: section
   level: 1
-hash: sha256:b48d0461413e1af3f612615fc4d61b6c6c4cce70bf6d3b62e626256820654e9c
+hash: sha256:e6406973a15129fdd26807fc49f64bbbdff7d3e285188b2eb1ec5bb86113085a
